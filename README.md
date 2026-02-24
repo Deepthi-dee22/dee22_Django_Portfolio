@@ -36,7 +36,3 @@ Through this portfolio, I learned how to connect frontend templates with backend
 ## 🌍 Live Portfolio
 
 🔗 View my portfolio here: [Click Here](http://127.0.0.1:8000/)
-
-## 📸 Portfolio Preview
-
-![Portfolio Preview](portfolio(Django).png)
